@@ -52,6 +52,7 @@ vim.filetype.add {
     yml = yaml_ft,
     yaml = yaml_ft,
     xsh = "python",
+    jenkinsfile = "groovy",
   },
   filename = {
     ["inventory"] = "ini",
